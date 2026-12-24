@@ -99,7 +99,7 @@ GEM
       rexml
     crass (1.0.8)
     date (3.6.0)
-    debug (1.13.1)
+    debug (1.13.2)
       irb (~> 1.17)
       reline (>= 0.3.8)
     diff-lcs (2.1.0)
